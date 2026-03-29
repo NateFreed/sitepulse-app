@@ -16,6 +16,7 @@ export default function Navbar() {
   const navLinks = [
     { href: '/audits', label: 'Audits' },
     { href: '/monitoring', label: 'Monitoring' },
+    { href: '/settings', label: 'Settings' },
   ];
 
   return (

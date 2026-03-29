@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { getUser } from '@/lib/auth';
 import ScoreGauge from '@/components/ScoreGauge';
+import AppTutorial from '@/components/AppTutorial';
 import { getGrade } from '@/lib/types';
 
 // Mock data — will be replaced by Supabase queries
@@ -50,6 +51,7 @@ export default function DashboardPage() {
 
   return (
     <div className="max-w-4xl mx-auto py-8 px-4 space-y-6">
+      <AppTutorial />
       <div className="flex items-center justify-between">
         <h1 className="text-2xl font-bold text-foreground">Monitored Sites</h1>
         <Link
